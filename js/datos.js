@@ -398,38 +398,15 @@ const RECURSOS = [
     estado: "verificado"
   },
 
-  // Portales de empleo
+  // Portales de empleo (solo links comprobados)
   {
     categoria: "empleo",
-    titulo: "Computrabajo",
-    descripcion: "Bolsa de trabajo con muchas ofertas. Se puede filtrar por \"sin experiencia\".",
-    url: "https://www.computrabajo.com.ar/",
+    titulo: "Dónde presentar el CV y buscar empleo (Gobierno de la Nación)",
+    descripcion: "Página oficial del Estado con una lista de consultoras y portales de empleo donde podés enviar tu CV. El gobierno aclara que no respalda ni ordena esos servicios.",
+    url: "https://www.argentina.gob.ar/trabajo/bolsadeempleo",
+    textoBoton: "Ver la lista",
     zona: "nacional",
     estado: "verificado"
-  },
-  {
-    categoria: "empleo",
-    titulo: "Bumeran",
-    descripcion: "Portal de empleo con búsqueda por localidad, área y tipo de contratación.",
-    url: "https://www.bumeran.com.ar/",
-    zona: "nacional",
-    estado: "verificado"
-  },
-  {
-    categoria: "empleo",
-    titulo: "Portal Empleo (Gobierno de la Nación)",
-    descripcion: "Plataforma oficial del Estado con programas de inserción laboral y capacitación.",
-    url: "https://www.argentina.gob.ar/empleo",
-    zona: "nacional",
-    estado: "verificado"
-  },
-  {
-    categoria: "empleo",
-    titulo: "TrabajoBA (Ciudad)",
-    descripcion: "Bolsa de empleo de la Ciudad de Buenos Aires. Falta el link oficial.",
-    url: "",
-    zona: "caba",
-    estado: "pendiente"
   },
 
   // Descargas
