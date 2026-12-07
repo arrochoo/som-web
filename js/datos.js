@@ -136,3 +136,21 @@ const RECURSOS = [
     estado: "pendiente"
   }
 ];
+
+// Novedades de cada versión (la más nueva primero)
+const NOVEDADES = [
+  {
+    version: "1.2.0",
+    titulo: "S.O.M. estrena logo",
+    cambios: [
+      "El día de hoy resaltado en el horario, y copiar las clases de un día a otro.",
+      "Cuánto necesitás en la próxima evaluación, y un mini gráfico por materia.",
+      "Pendientes de cada materia a la vista.",
+      "Filtrá tus tareas: pendientes, entregadas o vencidas.",
+      "Duplicar tareas y ordenar materias.",
+      "Resumen de tu semana en Inicio."
+    ]
+  }
+];
+
+const VERSION_ACTUAL = "1.2.0";

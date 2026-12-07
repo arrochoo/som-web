@@ -3,32 +3,141 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi futuro | S.O.M.</title>
+  <title>S.O.M. · Sistema de Organización y Manejo del alumno</title>
+  <meta name="description" content="S.O.M.: app escolar para organizar materias, horarios, tareas y notas. Descargá el instalador y mirá la sección Mi futuro.">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <header class="cabecera">
-    <p class="etiqueta">S.O.M. // módulo</p>
-    <h1>Mi futuro</h1>
-    <p class="linea-animada">Recursos para alumnos de escuela técnica que están por egresar o ya egresaron<span class="puntos" aria-hidden="true"></span></p>
+  <header class="barra">
+    <a class="marca" href="#inicio">S.O.M.<span class="puntos" aria-hidden="true"></span></a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#inicio" data-seccion="inicio">Inicio</a>
+      <a href="#descargar" data-seccion="descargar">Descargar</a>
+      <a href="#presentacion" data-seccion="presentacion">Presentación</a>
+      <a href="#novedades" data-seccion="novedades">Novedades</a>
+      <a href="#nosotros" data-seccion="nosotros">Sobre nosotros</a>
+      <a href="#futuro" data-seccion="futuro">Mi futuro</a>
+      <a href="#contacto" data-seccion="contacto">Contacto</a>
+    </nav>
   </header>
 
   <main>
-    <section class="filtros" aria-label="Filtros por zona">
-      <h2 class="titulo-filtro">Zona<span class="puntos" aria-hidden="true"></span></h2>
-      <div id="filtro-zonas" class="botones"></div>
+    <!-- INICIO -->
+    <section id="inicio" class="seccion" aria-labelledby="t-inicio">
+      <p class="etiqueta">S.O.M. // sistema de organización</p>
+      <h1 id="t-inicio">Organizá tu año escolar<span class="puntos" aria-hidden="true"></span></h1>
+      <p class="lead">S.O.M. es una app de escritorio para alumnos de escuela técnica. Tenés tus materias, horarios, tareas, exámenes y notas en un solo lugar.</p>
+      <div class="acciones">
+        <a class="boton-principal" href="#descargar">Descargar S.O.M.</a>
+        <a class="boton-secundario" href="#presentacion">Ver qué hace</a>
+      </div>
+      <ul class="tarjetas-inicio">
+        <li><h3>Materias y horarios</h3><p>Cargá tus materias y el horario de cada día.</p></li>
+        <li><h3>Tareas y exámenes</h3><p>Fechas con calendario en español, sin fines de semana.</p></li>
+        <li><h3>Notas y promedios</h3><p>Promedio por materia y cuánto necesitás en la próxima evaluación.</p></li>
+        <li><h3>Copias de seguridad</h3><p>Pasá tus datos a otra computadora cuando quieras.</p></li>
+      </ul>
     </section>
 
-    <section id="categorias" class="categorias" aria-live="polite"></section>
-    <p id="vacio" class="vacio" hidden>No hay recursos para esta zona<span class="puntos" aria-hidden="true"></span></p>
+    <!-- DESCARGAR -->
+    <section id="descargar" class="seccion" aria-labelledby="t-descargar" hidden>
+      <h1 id="t-descargar">Descargar<span class="puntos" aria-hidden="true"></span></h1>
+      <p class="lead">Última versión: <strong data-version>1.2.0</strong></p>
+      <div class="bloque">
+        <h2>Windows</h2>
+        <p>Bajá el instalador desde la última versión publicada y ejecutalo. Vas a necesitar permiso de administrador para instalarlo.</p>
+        <a class="boton-principal" href="https://github.com/arrochoo/SOM-releases/releases/latest" target="_blank" rel="noopener noreferrer">Ir a la última versión</a>
+      </div>
+      <div class="bloque">
+        <h2>Actualizaciones</h2>
+        <p>Cuando sale una versión nueva, S.O.M. te avisa y la instala sin que tengas que volver a bajarla a mano.</p>
+      </div>
+      <div class="bloque">
+        <h2>Android</h2>
+        <p>Estamos pensando en una versión para celular. Todavía no está disponible.</p>
+      </div>
+    </section>
+
+    <!-- PRESENTACIÓN -->
+    <section id="presentacion" class="seccion" aria-labelledby="t-presentacion" hidden>
+      <h1 id="t-presentacion">Presentación<span class="puntos" aria-hidden="true"></span></h1>
+      <div class="bloque">
+        <h2>Qué es S.O.M.</h2>
+        <p>S.O.M. (Sistema de Organización y Manejo del alumno) es un programa de escritorio hecho por dos alumnos de escuela técnica. Sirve para llevar el control de tu año escolar sin depender de cuadernos ni de papeles sueltos.</p>
+      </div>
+      <div class="bloque">
+        <h2>Lo que podés hacer</h2>
+        <ul class="lista-simple">
+          <li>Cargar tus materias y el horario de cada día, con el día de hoy resaltado.</li>
+          <li>Anotar tareas y exámenes, filtrarlos por pendientes, entregadas o vencidas.</li>
+          <li>Ver tus notas, promedios por materia y un mini gráfico de cada una.</li>
+          <li>Saber cuánto necesitás en la próxima evaluación para llegar a tu objetivo.</li>
+          <li>Guardar links útiles por materia, para no perderlos.</li>
+          <li>Exportar tu horario como imagen y hacer copias de seguridad de tus datos.</li>
+        </ul>
+      </div>
+      <div class="bloque">
+        <h2>Cómo funciona</h2>
+        <p>Cada cuenta se guarda en tu computadora. Podés tener varias cuentas en la misma máquina, y la contraseña protege tus datos. Si olvidás la contraseña, te mandamos un código al correo de la cuenta.</p>
+      </div>
+    </section>
+
+    <!-- NOVEDADES -->
+    <section id="novedades" class="seccion" aria-labelledby="t-novedades" hidden>
+      <h1 id="t-novedades">Novedades<span class="puntos" aria-hidden="true"></span></h1>
+      <div id="lista-novedades" class="novedades"></div>
+    </section>
+
+    <!-- SOBRE NOSOTROS -->
+    <section id="nosotros" class="seccion" aria-labelledby="t-nosotros" hidden>
+      <h1 id="t-nosotros">Sobre nosotros<span class="puntos" aria-hidden="true"></span></h1>
+      <p class="lead">Somos Santiago Arroyo y Benjamín Carnovale. Hacemos S.O.M. juntos: Santiago arma la app y Benjamín se encarga del diseño de la interfaz y de parte del correo de soporte.</p>
+      <div class="integrantes">
+        <div class="bloque">
+          <h2>Santiago Arroyo</h2>
+          <p>Programación de la app en Python.</p>
+        </div>
+        <div class="bloque">
+          <h2>Benjamín Carnovale</h2>
+          <p>Diseño de la interfaz y soporte.</p>
+        </div>
+      </div>
+      <p>Código y versiones: <a href="https://github.com/arrochoo/SOM-releases" target="_blank" rel="noopener noreferrer">github.com/arrochoo/SOM-releases</a></p>
+    </section>
+
+    <!-- MI FUTURO -->
+    <section id="futuro" class="seccion" aria-labelledby="t-futuro" hidden>
+      <p class="etiqueta">S.O.M. // mi futuro</p>
+      <h1 id="t-futuro">Saber sobre mi futuro<span class="puntos" aria-hidden="true"></span></h1>
+      <p class="lead">Recursos para alumnos de escuela técnica que están por egresar o ya egresaron.</p>
+
+      <div class="filtros" aria-label="Filtros por zona">
+        <h2 class="titulo-filtro">Zona<span class="puntos" aria-hidden="true"></span></h2>
+        <div id="filtro-zonas" class="botones"></div>
+      </div>
+
+      <div id="categorias" class="categorias" aria-live="polite"></div>
+      <p id="vacio" class="vacio" hidden>No hay recursos para esta zona<span class="puntos" aria-hidden="true"></span></p>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="seccion" aria-labelledby="t-contacto" hidden>
+      <h1 id="t-contacto">Contacto<span class="puntos" aria-hidden="true"></span></h1>
+      <p class="lead">¿Tenés una sugerencia, encontraste un error o falta algo? Escribinos.</p>
+      <div class="bloque">
+        <h2>Correo de soporte</h2>
+        <p><a href="mailto:som.soporteoficial@gmail.com?subject=S.O.M.%20-%20consulta">som.soporteoficial@gmail.com</a></p>
+        <p class="meta">Incluí la versión de S.O.M. que usás.</p>
+      </div>
+    </section>
   </main>
 
   <footer class="pie">
-    <p>Contacto: <a href="mailto:som.soporteoficial@gmail.com">som.soporteoficial@gmail.com</a></p>
-    <p>S.O.M. · Santiago Arroyo y Benjamin Carnovale</p>
+    <p>S.O.M. · Santiago Arroyo y Benjamín Carnovale</p>
   </footer>
 
   <script src="js/datos.js"></script>
+  <script src="js/navegacion.js"></script>
   <script src="js/filtros.js"></script>
 </body>
 </html>
