@@ -21,6 +21,14 @@ const ZONAS = [
   { id: "san-martin",      nombre: "San Martín" },
   { id: "la-matanza",      nombre: "La Matanza" },
   { id: "provincia",       nombre: "Provincia de Buenos Aires" },
+  { id: "avellaneda", nombre: "Avellaneda" },
+  { id: "lanus", nombre: "Lanús" },
+  { id: "quilmes", nombre: "Quilmes" },
+  { id: "moron", nombre: "Morón" },
+  { id: "hurlingham", nombre: "Hurlingham" },
+  { id: "moreno", nombre: "Moreno" },
+  { id: "jose-c-paz", nombre: "José C. Paz" },
+  { id: "florencio-varela", nombre: "Florencio Varela" },
   { id: "nacional",        nombre: "Todo el país" },
   { id: "online",          nombre: "Online" }
 ];
@@ -187,23 +195,147 @@ const RECURSOS = [
     localidad: "Vicente López",
     estado: "verificado"
   },
+
   {
     categoria: "universidades",
-    titulo: "Universidad Siglo 21 · Centro en Vicente López",
-    descripcion: "Universidad privada con centro universitario en Vicente López. Falta el link oficial.",
-    url: "",
-    zona: "vicente-lopez",
-    localidad: "Vicente López",
-    estado: "pendiente"
+    titulo: "UCA (Pontificia Universidad Católica Argentina)",
+    descripcion: "Universidad privada. Campus Puerto Madero, Av. Alicia Moreau de Justo 1300, CABA.",
+    url: "https://www.uca.edu.ar/",
+    zona: "caba",
+    localidad: "Puerto Madero",
+    estado: "verificado"
   },
   {
     categoria: "universidades",
-    titulo: "UAI (Universidad Abierta Interamericana) · sede Tigre",
-    descripcion: "Universidad privada. Sede en Tigre (zona norte). Falta confirmar el link oficial.",
-    url: "",
+    titulo: "ITBA (Instituto Tecnológico de Buenos Aires)",
+    descripcion: "Universidad privada especializada en ingeniería, tecnología y negocios. Av. Eduardo Madero 399, CABA.",
+    url: "https://www.itba.edu.ar/",
+    zona: "caba",
+    localidad: "Puerto Madero",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UADE (Universidad Argentina de la Empresa)",
+    descripcion: "Universidad privada con más de 60 años y carreras de grado y posgrado. Sede en CABA.",
+    url: "https://www.uade.edu.ar/",
+    zona: "caba",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "USAL (Universidad del Salvador)",
+    descripcion: "Universidad privada jesuita. Sede central en CABA (Palermo) y campus en Pilar.",
+    url: "https://www.usal.edu.ar/",
+    zona: "caba",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UTDT (Universidad Torcuato Di Tella)",
+    descripcion: "Universidad privada sin fines de lucro, con foco en ciencias sociales, economía y negocios. Campus en CABA.",
+    url: "https://www.utdt.edu/",
+    zona: "caba",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UDESA (Universidad de San Andrés)",
+    descripcion: "Universidad privada. Campus en Victoria (Vito Dumas 284), en la zona norte del Gran Buenos Aires.",
+    url: "https://www.udesa.edu.ar/",
     zona: "provincia",
-    localidad: "Tigre",
-    estado: "pendiente"
+    localidad: "Victoria",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UNDAV (Universidad Nacional de Avellaneda)",
+    descripcion: "Universidad pública y gratuita. Rectorado en España 350, Avellaneda, con sedes en Piñeyro, 12 de Octubre, Arenales y Constitución.",
+    url: "https://undav.edu.ar/",
+    zona: "avellaneda",
+    localidad: "Avellaneda",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UNQ (Universidad Nacional de Quilmes)",
+    descripcion: "Universidad pública y gratuita. Sede central en Bernal (Roque Sáenz Peña 352).",
+    url: "https://www.unq.edu.ar/",
+    zona: "quilmes",
+    localidad: "Bernal",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UNLa (Universidad Nacional de Lanús)",
+    descripcion: "Universidad pública y gratuita. Campus en Remedios de Escalada (29 de Septiembre 3901), Lanús.",
+    url: "https://www.unla.edu.ar/",
+    zona: "lanus",
+    localidad: "Remedios de Escalada",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UNAJ (Universidad Nacional Arturo Jauretche)",
+    descripcion: "Universidad pública y gratuita. Sede central en Florencio Varela (Av. Calchaquí 6200).",
+    url: "https://www.unaj.edu.ar/",
+    zona: "florencio-varela",
+    localidad: "Florencio Varela",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UNAHUR (Universidad Nacional de Hurlingham)",
+    descripcion: "Universidad pública y gratuita. Sede en Villa Tesei (Av. Gdor. Vergara 2222), Hurlingham.",
+    url: "https://www.unahur.edu.ar/",
+    zona: "hurlingham",
+    localidad: "Villa Tesei",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UNPAZ (Universidad Nacional José C. Paz)",
+    descripcion: "Universidad pública y gratuita. Campus en José C. Paz (Leandro N. Alem 4731).",
+    url: "https://www.unpaz.edu.ar/",
+    zona: "jose-c-paz",
+    localidad: "José C. Paz",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UNM (Universidad Nacional de Moreno)",
+    descripcion: "Universidad pública y gratuita. Sede en Moreno (Av. Bartolomé Mitre 1891).",
+    url: "https://www.unm.edu.ar/",
+    zona: "moreno",
+    localidad: "Moreno",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "Universidad de Morón",
+    descripcion: "Universidad privada fundada en 1960. Sede en Morón.",
+    url: "https://www.unimoron.edu.ar/",
+    zona: "moron",
+    localidad: "Morón",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UNGS (Universidad Nacional de General Sarmiento)",
+    descripcion: "Universidad pública y gratuita. Campus en Los Polvorines.",
+    url: "https://www.ungs.edu.ar/",
+    zona: "provincia",
+    localidad: "Los Polvorines",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UNLu (Universidad Nacional de Luján)",
+    descripcion: "Universidad pública y gratuita. Sede central en Luján, con sedes en Campana, San Miguel, San Fernando y CABA.",
+    url: "https://www.unlu.edu.ar/",
+    zona: "provincia",
+    localidad: "Luján",
+    estado: "verificado"
   },
 
   // Portales de empleo
