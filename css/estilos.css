@@ -319,7 +319,14 @@ main {
 /* Lista centrada como siempre. En pantallas anchas, los recursos directos
    van chiquitos en el margen izquierdo, a la altura del medio de la lista */
 #categorias { position: relative; }
-.lista-categorias { display: grid; gap: 12px; min-width: 0; }
+.lista-categorias {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  align-content: start;
+  align-self: start;
+}
+.lista-categorias > .categoria { align-self: start; }
 .directas-fila { display: flex; flex-direction: column; gap: 12px; }
 @media (min-width: 1000px) {
   #categorias.con-lateral {
