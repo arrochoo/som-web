@@ -316,16 +316,24 @@ main {
 .sin-resultados { margin: 0; }
 
 /* Categoría con un solo recurso: botón directo, sin desplegable */
+.directas-fila {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 12px;
+}
 .categoria-directa {
+  width: 280px;
+  max-width: 100%;
   background: var(--panel);
   border: 1px solid var(--linea);
   border-left: 4px solid var(--color, var(--naranja));
   border-radius: 6px;
-  padding: 16px 18px;
+  padding: 12px 14px;
   display: grid;
-  gap: 12px;
+  gap: 8px;
 }
-.categoria-directa .tarjeta { max-width: 520px; }
+.categoria-directa .nombre-cat { font-size: 0.95rem; }
 
 /* Tarjetas: la tarjeta entera es el link cuando está verificada */
 .tarjeta {
