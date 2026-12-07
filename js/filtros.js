@@ -166,25 +166,25 @@
     dibujarZonas();
     contCategorias.innerHTML = "";
     let total = 0;
-    const directas = [];
+    // Columna izquierda: categorías con un solo recurso. Derecha: los desplegables.
+    const columnaDirectas = document.createElement("div");
+    columnaDirectas.className = "directas-fila";
+    const columnaListas = document.createElement("div");
+    columnaListas.className = "lista-categorias";
     CATEGORIAS.forEach(cat => {
       const recursos = RECURSOS.filter(r =>
         r.categoria === cat.id && (estado.zona === null || r.zona === estado.zona)
       );
       total += recursos.length;
       if (recursos.length === 1) {
-        directas.push(directa(cat, recursos[0]));
+        columnaDirectas.appendChild(directa(cat, recursos[0]));
       } else {
-        contCategorias.appendChild(seccion(cat, recursos));
+        columnaListas.appendChild(seccion(cat, recursos));
       }
     });
-    // Las categorías con un solo recurso van juntas, en una fila chica a la izquierda
-    if (directas.length) {
-      const fila = document.createElement("div");
-      fila.className = "directas-fila";
-      directas.forEach(d => fila.appendChild(d));
-      contCategorias.appendChild(fila);
-    }
+    const hayDirectas = columnaDirectas.childElementCount > 0;
+    contCategorias.classList.toggle("con-lateral", hayDirectas);
+    contCategorias.append(...(hayDirectas ? [columnaDirectas] : []), columnaListas);
     vacio.hidden = total > 0;
   }
 

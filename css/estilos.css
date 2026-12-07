@@ -316,15 +316,22 @@ main {
 .sin-resultados { margin: 0; }
 
 /* Categoría con un solo recurso: botón directo, sin desplegable */
+/* Dos columnas: recursos directos a la izquierda, desplegables a la derecha */
+#categorias.con-lateral {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
 .directas-fila {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-start;
+  flex-direction: column;
   gap: 12px;
+  align-self: center;
 }
+.lista-categorias { display: grid; gap: 12px; min-width: 0; }
 .categoria-directa {
-  width: 280px;
-  max-width: 100%;
+  width: 100%;
   background: var(--panel);
   border: 1px solid var(--linea);
   border-left: 4px solid var(--color, var(--naranja));
@@ -389,6 +396,7 @@ main {
   .menu a { font-size: 0.82rem; padding: 6px 8px; }
   .seccion h1 { font-size: 1.6rem; }
   .lista-cat { grid-template-columns: 1fr; }
+  #categorias.con-lateral { grid-template-columns: 1fr; }
   .categoria summary { padding: 14px; }
 }
 
