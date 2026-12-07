@@ -322,12 +322,14 @@ main {
 .lista-categorias { display: grid; gap: 12px; min-width: 0; }
 .directas-fila { display: flex; flex-direction: column; gap: 12px; }
 @media (min-width: 1000px) {
+  #categorias.con-lateral {
+    min-height: 660px;
+  }
   #categorias.con-lateral .directas-fila {
     position: absolute;
     right: 100%;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 200px;
+    top: 0;
+    width: 220px;
     margin-right: 24px;
   }
 }
