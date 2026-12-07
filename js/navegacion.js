@@ -40,7 +40,9 @@
   }
 
   function desdeHash() {
-    mostrar(location.hash.replace("#", "") || por_defecto);
+    // "#futuro/universidades" → sección "futuro"; la categoría la abre filtros.js
+    const sec = location.hash.replace("#", "").split("/")[0];
+    mostrar(sec || por_defecto);
   }
 
   window.addEventListener("hashchange", desdeHash);
