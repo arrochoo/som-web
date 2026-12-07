@@ -121,7 +121,7 @@ const RECURSOS = [
   {
     categoria: "universidades",
     titulo: "UBA (Universidad de Buenos Aires)",
-    descripcion: "Universidad pública y gratuita, con facultades en CABA. Tiene CBC y orientación vocacional.",
+    descripcion: "Universidad pública y gratuita. Tiene CBC, el primer año común de todas sus carreras. Facultades en CABA, como Ingeniería (Av. Paseo Colón 850).",
     url: "https://www.uba.ar/",
     zona: "caba",
     estado: "verificado"
@@ -145,7 +145,7 @@ const RECURSOS = [
   {
     categoria: "universidades",
     titulo: "UNTREF (Universidad Nacional de Tres de Febrero)",
-    descripcion: "Sedes en Caseros, Palomar, Villa Lynch, Sáenz Peña y CABA. Direcciones a confirmar en el sitio oficial.",
+    descripcion: "Sedes en Caseros (Valentín Gómez 4752 y 4828, Av. San Martín 2921 y 2508), Palomar (Los Aromos 6231), Villa Lynch y Sáenz Peña (rectorado, Mosconi 2736). Confirmar en el sitio oficial.",
     url: "https://www.untref.edu.ar/",
     zona: "tres-de-febrero",
     localidad: "Caseros",
@@ -171,10 +171,38 @@ const RECURSOS = [
   },
   {
     categoria: "universidades",
-    titulo: "Universidades de Vicente López",
-    descripcion: "Pendiente: no encontramos todavía una universidad con sede en Vicente López.",
+    titulo: "UCES (Universidad de Ciencias Empresariales y Sociales)",
+    descripcion: "Universidad privada. Sedes en Vicente López (12 de Octubre 41), Olivos y San Isidro, y también en CABA.",
+    url: "http://www.uces.edu.ar/",
+    zona: "vicente-lopez",
+    localidad: "Vicente López",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UBA · CBC sede Vicente López",
+    descripcion: "El CBC es el primer año común de las carreras de la UBA. Tiene una sede en Vicente López (zona norte).",
+    url: "https://www.uba.ar/",
+    zona: "vicente-lopez",
+    localidad: "Vicente López",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "Universidad Siglo 21 · Centro en Vicente López",
+    descripcion: "Universidad privada con centro universitario en Vicente López. Falta el link oficial.",
     url: "",
     zona: "vicente-lopez",
+    localidad: "Vicente López",
+    estado: "pendiente"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UAI (Universidad Abierta Interamericana) · sede Tigre",
+    descripcion: "Universidad privada. Sede en Tigre (zona norte). Falta confirmar el link oficial.",
+    url: "",
+    zona: "provincia",
+    localidad: "Tigre",
     estado: "pendiente"
   },
 
