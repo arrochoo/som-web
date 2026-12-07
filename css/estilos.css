@@ -330,13 +330,13 @@ main {
 .directas-fila { display: flex; flex-direction: column; gap: 12px; }
 @media (min-width: 1000px) {
   #categorias.con-lateral {
-    min-height: 660px;
+    min-height: 900px;
   }
   #categorias.con-lateral .directas-fila {
     position: absolute;
     right: 100%;
     top: 0;
-    width: 220px;
+    width: 260px;
     margin-right: 24px;
   }
 }

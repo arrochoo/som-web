@@ -401,8 +401,8 @@ const RECURSOS = [
   // Portales de empleo (solo links comprobados)
   {
     categoria: "empleo",
-    titulo: "Dónde presentar el CV y buscar empleo (Gobierno de la Nación)",
-    descripcion: "Página oficial del Estado con una lista de consultoras y portales de empleo donde podés enviar tu CV. El gobierno aclara que no respalda ni ordena esos servicios.",
+    titulo: "Portales para enviar tu CV",
+    descripcion: "Lista oficial del Gobierno de la Nación. No la ordena ni la recomienda.",
     url: "https://www.argentina.gob.ar/trabajo/bolsadeempleo",
     textoBoton: "Ver la lista",
     zona: "nacional",
