@@ -179,7 +179,7 @@ const RECURSOS = [
   {
     categoria: "test",
     titulo: "Test vocacional: Universidad de Palermo",
-    descripcion: "Test online y gratuito para explorar intereses y áreas de estudio. Es orientativo y no reemplaza una orientación profesional con psicólogos o psicopedagogos.",
+    descripcion: "Test online y gratuito para explorar intereses. Es orientativo.",
     url: "https://www.palermo.edu/ingresantes/test-vocacional.html",
     zona: "online",
     estado: "verificado"

@@ -316,20 +316,21 @@ main {
 .sin-resultados { margin: 0; }
 
 /* Categoría con un solo recurso: botón directo, sin desplegable */
-/* Dos columnas: recursos directos a la izquierda, desplegables a la derecha */
-#categorias.con-lateral {
-  display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
-  gap: 18px;
-  align-items: start;
-}
-.directas-fila {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  align-self: center;
-}
+/* Lista centrada como siempre. En pantallas anchas, los recursos directos
+   van chiquitos en el margen izquierdo, a la altura del medio de la lista */
+#categorias { position: relative; }
 .lista-categorias { display: grid; gap: 12px; min-width: 0; }
+.directas-fila { display: flex; flex-direction: column; gap: 12px; }
+@media (min-width: 1000px) {
+  #categorias.con-lateral .directas-fila {
+    position: absolute;
+    right: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 200px;
+    margin-right: 24px;
+  }
+}
 .categoria-directa {
   width: 100%;
   background: var(--panel);
@@ -396,7 +397,6 @@ main {
   .menu a { font-size: 0.82rem; padding: 6px 8px; }
   .seccion h1 { font-size: 1.6rem; }
   .lista-cat { grid-template-columns: 1fr; }
-  #categorias.con-lateral { grid-template-columns: 1fr; }
   .categoria summary { padding: 14px; }
 }
 
