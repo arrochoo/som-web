@@ -105,6 +105,7 @@
   function seccion(cat, recursos) {
     const det = document.createElement("details");
     det.className = "categoria";
+    det.dataset.cat = cat.id;
     det.style.setProperty("--color", cat.color);
     det.open = estado.abiertas.has(cat.id);
     det.addEventListener("toggle", () => {
@@ -188,5 +189,17 @@
     vacio.hidden = total > 0;
   }
 
+  // Enlace desde la app: #futuro/<categoria> despliega esa categoría y la lleva a la vista
+  function abrirDesdeHash() {
+    const cat = location.hash.replace("#", "").split("/")[1];
+    if (!cat) return;
+    estado.abiertas.add(cat);
+    actualizar();
+    const det = contCategorias.querySelector('details[data-cat="' + cat + '"]');
+    if (det) det.scrollIntoView({ block: "start" });
+  }
+
+  window.addEventListener("hashchange", abrirDesdeHash);
   actualizar();
+  abrirDesdeHash();
 })();
