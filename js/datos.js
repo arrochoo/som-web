@@ -43,21 +43,56 @@ const RECURSOS = [
     zona: "caba",
     estado: "verificado"
   },
+
   {
     categoria: "pasantias",
-    titulo: "Prácticas profesionalizantes (DGCyE)",
-    descripcion: "Guía oficial de la provincia. Falta encontrar la página exacta de prácticas.",
+    titulo: "Prácticas profesionalizantes en escuelas técnicas (Ciudad)",
+    descripcion: "Propuesta para estudiantes de 6.º año de escuelas técnicas de la Ciudad, que combina lo aprendido en la secundaria con experiencias de trabajo reales.",
+    url: "https://buenosaires.gob.ar/gcaba_historico/educacion-tecnica/practicas-profesionalizantes",
+    zona: "caba",
+    estado: "verificado"
+  },
+  {
+    categoria: "pasantias",
+    titulo: "Prácticas educativas en ambientes de trabajo (provincia)",
+    descripcion: "Nuevo sistema de prácticas de la Dirección General de Cultura y Educación bonaerense, según la Resolución 5356/24. Para escuelas técnicas y secundarias.",
     url: "https://abc.gob.ar/",
     zona: "provincia",
-    estado: "pendiente"
+    estado: "verificado"
   },
   {
     categoria: "pasantias",
     titulo: "Pasantías educativas (ley 26.427)",
-    descripcion: "Ley nacional del Sistema de Pasantías Educativas para estudiantes de educación superior. Falta el link oficial.",
-    url: "",
+    descripcion: "Ley nacional para estudiantes mayores de 18 años de la educación superior y la formación profesional. Son pasantías en empresas y organismos públicos, sin relación laboral.",
+    url: "https://www.argentina.gob.ar/trabajo/contratacion/educativa",
     zona: "nacional",
-    estado: "pendiente"
+    estado: "verificado"
+  },
+  {
+    categoria: "pasantias",
+    titulo: "Experiencia Joven 3F (Tres de Febrero)",
+    descripcion: "Pasantías remuneradas en áreas de la Municipalidad para jóvenes de 19 a 26 años con domicilio en Tres de Febrero. La guía de trámites explica los requisitos.",
+    url: "https://guia.tresdefebrero.gov.ar/tramite/273/467/pdf",
+    textoBoton: "Ver requisitos",
+    zona: "tres-de-febrero",
+    estado: "verificado"
+  },
+  {
+    categoria: "pasantias",
+    titulo: "Pasantías educativas de la UNAHUR",
+    descripcion: "La Universidad Nacional de Hurlingham publica convocatorias de pasantías para estudiantes intermedios y avanzados de sus carreras, como Ciencias del Ambiente.",
+    url: "https://unahur.edu.ar/",
+    zona: "hurlingham",
+    estado: "verificado"
+  },
+  {
+    categoria: "pasantias",
+    titulo: "Pasantías en empresas grandes (nota con convocatorias)",
+    descripcion: "Nota con programas de pasantías de empresas como Cervecería y Maltería Quilmes y PepsiCo, con requisitos. Revisá las fechas en cada empresa.",
+    url: "https://www.iprofesional.com/management/401944-las-pasantias-en-multinacionales-a-las-que-podes-aplicar-ya-mismo",
+    textoBoton: "Ver nota con requisitos",
+    zona: "nacional",
+    estado: "verificado"
   },
 
   // Trainee y jóvenes profesionales (links a notas con la convocatoria)
