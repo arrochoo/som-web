@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi futuro | S.O.M.</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <p class="etiqueta">S.O.M. // módulo</p>
+    <h1>Mi futuro</h1>
+    <p class="linea-animada">Recursos para alumnos de escuela técnica que están por egresar o ya egresaron<span class="puntos" aria-hidden="true"></span></p>
+  </header>
+
+  <main>
+    <section class="filtros" aria-label="Filtros por zona">
+      <h2 class="titulo-filtro">Zona<span class="puntos" aria-hidden="true"></span></h2>
+      <div id="filtro-zonas" class="botones"></div>
+    </section>
+
+    <section id="categorias" class="categorias" aria-live="polite"></section>
+    <p id="vacio" class="vacio" hidden>No hay recursos para esta zona<span class="puntos" aria-hidden="true"></span></p>
+  </main>
+
+  <footer class="pie">
+    <p>Contacto: <a href="mailto:som.soporteoficial@gmail.com">som.soporteoficial@gmail.com</a></p>
+    <p>S.O.M. · Santiago Arroyo y Benjamin Carnovale</p>
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/filtros.js"></script>
+</body>
+</html>
