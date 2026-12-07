@@ -115,9 +115,9 @@ const RECURSOS = [
   {
     categoria: "trainee",
     titulo: "Jóvenes Profesionales de Pan American Energy",
-    descripcion: "Programa de incorporación en sedes de todo el país. La nota explica cómo inscribirse.",
+    descripcion: "Convocatoria 2026 con inscripción hasta el 4 de mayo. Ya cerró; la nota describe el programa.",
     url: "https://www.infobae.com/economia/networking/2026/04/15/pan-american-energy-abrio-las-inscripciones-para-su-programa-de-jovenes-profesionales-2026/",
-    textoBoton: "Ver nota con inscripción",
+    textoBoton: "Ver nota del programa",
     zona: "nacional",
     estado: "verificado"
   },
@@ -397,6 +397,73 @@ const RECURSOS = [
     localidad: "Luján",
     estado: "verificado"
   },
+  {
+    categoria: "universidades",
+    titulo: "UMET (Universidad Metropolitana para la Educación y el Trabajo)",
+    descripcion: "Universidad privada con sede en CABA. Tiene campus virtual y biblioteca en línea.",
+    url: "https://www.umet.edu.ar/",
+    zona: "caba",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UAI (Universidad Abierta Interamericana)",
+    descripcion: "Universidad privada con sedes en Buenos Aires y Rosario.",
+    url: "https://www.uai.edu.ar/",
+    zona: "caba",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UFLO (Universidad de Flores)",
+    descripcion: "Universidad privada con presencia en la Ciudad de Buenos Aires.",
+    url: "https://www.uflouniversidad.edu.ar/",
+    zona: "caba",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "Universidad Maimónides",
+    descripcion: "Universidad privada con carreras de grado y posgrado. Sede en CABA (Hidalgo 775).",
+    url: "https://www.maimonides.edu/",
+    zona: "caba",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UMSA (Universidad del Museo Social Argentino)",
+    descripcion: "Universidad privada con sede en CABA.",
+    url: "https://www.umsa.edu.ar/",
+    zona: "caba",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UNLZ (Universidad Nacional de Lomas de Zamora)",
+    descripcion: "Universidad pública y gratuita. Sede en Lomas de Zamora.",
+    url: "https://www.unlz.edu.ar/",
+    zona: "provincia",
+    localidad: "Lomas de Zamora",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "UNLP (Universidad Nacional de La Plata)",
+    descripcion: "Universidad pública y gratuita. Sede central en La Plata.",
+    url: "https://unlp.edu.ar/",
+    zona: "provincia",
+    localidad: "La Plata",
+    estado: "verificado"
+  },
+  {
+    categoria: "universidades",
+    titulo: "Universidad Austral",
+    descripcion: "Universidad privada con sedes en Pilar, CABA y Rosario.",
+    url: "https://www.austral.edu.ar/",
+    zona: "provincia",
+    localidad: "Pilar",
+    estado: "verificado"
+  },
 
   // Portales de empleo (solo links comprobados)
   {
@@ -406,6 +473,78 @@ const RECURSOS = [
     url: "https://www.argentina.gob.ar/trabajo/bolsadeempleo",
     textoBoton: "Ver la lista",
     zona: "nacional",
+    estado: "verificado"
+  },
+  {
+    categoria: "empleo",
+    titulo: "Portal Empleo: cómo registrarte",
+    descripcion: "Preguntas frecuentes del Portal Empleo del Gobierno nacional. Es gratuito para personas de 18 a 64 años y pide DNI, correo electrónico y celular.",
+    url: "https://www.argentina.gob.ar/node/332711",
+    textoBoton: "Leer preguntas frecuentes",
+    zona: "nacional",
+    estado: "verificado"
+  },
+  {
+    categoria: "empleo",
+    titulo: "Programa Fomentar Empleo",
+    descripcion: "Programa nacional para personas de 18 a 64 años que buscan trabajo o capacitarse. La inscripción se hace en el Portal Empleo.",
+    url: "https://www.argentina.gob.ar/trabajo/fomentarempleo",
+    textoBoton: "Ver el programa",
+    zona: "nacional",
+    estado: "verificado"
+  },
+  {
+    categoria: "empleo",
+    titulo: "Trabajo y empleo (Argentina.gob.ar)",
+    descripcion: "Página del Gobierno nacional con trámites y programas de trabajo y empleo.",
+    url: "https://www.argentina.gob.ar/tema/trabajar",
+    textoBoton: "Ver la página",
+    zona: "nacional",
+    estado: "verificado"
+  },
+  {
+    categoria: "empleo",
+    titulo: "Intermediación laboral (Ciudad)",
+    descripcion: "Servicio de la Ciudad para buscar trabajo: te inscribís en su base sociolaboral y recibís información sobre ofertas y capacitaciones.",
+    url: "https://buenosaires.gob.ar/desarrollohumanoyhabitat/intermediacion-laboral",
+    textoBoton: "Ver el servicio",
+    zona: "caba",
+    estado: "verificado"
+  },
+  {
+    categoria: "empleo",
+    titulo: "Empleo (Municipalidad de Tres de Febrero)",
+    descripcion: "Dirección de Empleo de la Municipalidad: orientación para buscar trabajo, ofertas laborales y programas de entrenamiento.",
+    url: "https://www.tresdefebrero.gov.ar/empleo3f/",
+    textoBoton: "Ver el servicio",
+    zona: "tres-de-febrero",
+    estado: "verificado"
+  },
+  {
+    categoria: "empleo",
+    titulo: "Secretaría de Producción, Comercio y Empleo (Lanús)",
+    descripcion: "Área de empleo de la Municipalidad de Lanús. Su página menciona programas de formación.",
+    url: "https://www.lanus.gob.ar/secretaria-de-produccion-comercio-y-empleo",
+    textoBoton: "Ver la secretaría",
+    zona: "lanus",
+    estado: "verificado"
+  },
+  {
+    categoria: "empleo",
+    titulo: "Portal de Empleo (Florencio Varela)",
+    descripcion: "Portal de intermediación laboral de la Municipalidad: registro, carga de CV y ofertas laborales.",
+    url: "https://empleo.florenciovarela.gov.ar/",
+    textoBoton: "Ir al portal",
+    zona: "florencio-varela",
+    estado: "verificado"
+  },
+  {
+    categoria: "empleo",
+    titulo: "Oficina de Empleo (Quilmes)",
+    descripcion: "Oficina de Empleo de la Municipalidad: orientación laboral, apoyo para buscar trabajo y asistencia para emprendedores.",
+    url: "https://www.quilmes.gov.ar/gestion/oficina_de_empleo.php",
+    textoBoton: "Ver la oficina",
+    zona: "quilmes",
     estado: "verificado"
   },
 
