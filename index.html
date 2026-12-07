@@ -8,8 +8,9 @@
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+  <div id="fondo" aria-hidden="true"></div>
   <header class="barra">
-    <a class="marca" href="#inicio">S.O.M.<span class="puntos" aria-hidden="true"></span></a>
+    <a class="marca" href="#inicio">S.O.M.</a>
     <nav class="menu" aria-label="Secciones">
       <a href="#inicio" data-seccion="inicio">Inicio</a>
       <a href="#descargar" data-seccion="descargar">Descargar</a>
@@ -25,7 +26,7 @@
     <!-- INICIO -->
     <section id="inicio" class="seccion" aria-labelledby="t-inicio">
       <p class="etiqueta">S.O.M. // sistema de organización</p>
-      <h1 id="t-inicio">Organizá tu año escolar<span class="puntos" aria-hidden="true"></span></h1>
+      <h1 id="t-inicio">Organizá tu año escolar</h1>
       <p class="lead">S.O.M. es una app de escritorio para alumnos de escuela técnica. Tenés tus materias, horarios, tareas, exámenes y notas en un solo lugar.</p>
       <div class="acciones">
         <a class="boton-principal" href="#descargar">Descargar S.O.M.</a>
@@ -41,7 +42,7 @@
 
     <!-- DESCARGAR -->
     <section id="descargar" class="seccion" aria-labelledby="t-descargar" hidden>
-      <h1 id="t-descargar">Descargar<span class="puntos" aria-hidden="true"></span></h1>
+      <h1 id="t-descargar">Descargar</h1>
       <p class="lead">Última versión: <strong data-version>1.2.0</strong></p>
       <div class="bloque">
         <h2>Windows</h2>
@@ -60,7 +61,7 @@
 
     <!-- PRESENTACIÓN -->
     <section id="presentacion" class="seccion" aria-labelledby="t-presentacion" hidden>
-      <h1 id="t-presentacion">Presentación<span class="puntos" aria-hidden="true"></span></h1>
+      <h1 id="t-presentacion">Presentación</h1>
       <div class="bloque">
         <h2>Qué es S.O.M.</h2>
         <p>S.O.M. (Sistema de Organización y Manejo del alumno) es un programa de escritorio hecho por dos alumnos de escuela técnica. Sirve para llevar el control de tu año escolar sin depender de cuadernos ni de papeles sueltos.</p>
@@ -84,13 +85,13 @@
 
     <!-- NOVEDADES -->
     <section id="novedades" class="seccion" aria-labelledby="t-novedades" hidden>
-      <h1 id="t-novedades">Novedades<span class="puntos" aria-hidden="true"></span></h1>
+      <h1 id="t-novedades">Novedades</h1>
       <div id="lista-novedades" class="novedades"></div>
     </section>
 
     <!-- SOBRE NOSOTROS -->
     <section id="nosotros" class="seccion" aria-labelledby="t-nosotros" hidden>
-      <h1 id="t-nosotros">Sobre nosotros<span class="puntos" aria-hidden="true"></span></h1>
+      <h1 id="t-nosotros">Sobre nosotros</h1>
       <p class="lead">Somos Santiago Arroyo y Benjamín Carnovale. Hacemos S.O.M. juntos: Santiago arma la app y Benjamín se encarga del diseño de la interfaz y de parte del correo de soporte.</p>
       <div class="integrantes">
         <div class="bloque">
@@ -108,21 +109,21 @@
     <!-- MI FUTURO -->
     <section id="futuro" class="seccion" aria-labelledby="t-futuro" hidden>
       <p class="etiqueta">S.O.M. // mi futuro</p>
-      <h1 id="t-futuro">Saber sobre mi futuro<span class="puntos" aria-hidden="true"></span></h1>
+      <h1 id="t-futuro">Saber sobre mi futuro</h1>
       <p class="lead">Recursos para alumnos de escuela técnica que están por egresar o ya egresaron.</p>
 
       <div class="filtros" aria-label="Filtros por zona">
-        <h2 class="titulo-filtro">Zona<span class="puntos" aria-hidden="true"></span></h2>
+        <h2 class="titulo-filtro">Zona</h2>
         <div id="filtro-zonas" class="botones"></div>
       </div>
 
       <div id="categorias" class="categorias" aria-live="polite"></div>
-      <p id="vacio" class="vacio" hidden>No hay recursos para esta zona<span class="puntos" aria-hidden="true"></span></p>
+      <p id="vacio" class="vacio" hidden>No hay recursos para esta zona</p>
     </section>
 
     <!-- CONTACTO -->
     <section id="contacto" class="seccion" aria-labelledby="t-contacto" hidden>
-      <h1 id="t-contacto">Contacto<span class="puntos" aria-hidden="true"></span></h1>
+      <h1 id="t-contacto">Contacto</h1>
       <p class="lead">¿Tenés una sugerencia, encontraste un error o falta algo? Escribinos.</p>
       <div class="bloque">
         <h2>Correo de soporte</h2>
@@ -138,6 +139,7 @@
 
   <script src="js/datos.js"></script>
   <script src="js/navegacion.js"></script>
+  <script src="js/fondo.js"></script>
   <script src="js/filtros.js"></script>
 </body>
 </html>

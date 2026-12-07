@@ -28,10 +28,19 @@
     });
   }
 
+  // Si el recurso está verificado, la tarjeta entera es un link.
+  // Si no, es un bloque sin link con el aviso de pendiente.
   function tarjeta(r) {
     const zona = ZONAS.find(z => z.id === r.zona);
-    const art = document.createElement("article");
-    art.className = "tarjeta";
+    const verificado = r.estado === "verificado" && r.url;
+    const art = document.createElement(verificado ? "a" : "article");
+    art.className = "tarjeta" + (verificado ? " tarjeta-enlace" : "");
+    if (verificado) {
+      art.href = r.url;
+      art.target = "_blank";
+      art.rel = "noopener noreferrer";
+      art.setAttribute("aria-label", r.titulo + " (se abre en otra pestaña)");
+    }
 
     const h = document.createElement("h3");
     h.textContent = r.titulo;
@@ -45,14 +54,11 @@
 
     art.append(h, p, meta);
 
-    if (r.estado === "verificado" && r.url) {
-      const a = document.createElement("a");
-      a.href = r.url;
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-      a.className = "enlace";
-      a.textContent = "Abrir sitio oficial";
-      art.appendChild(a);
+    if (verificado) {
+      const pie = document.createElement("span");
+      pie.className = "enlace";
+      pie.textContent = r.textoBoton || "Abrir sitio oficial";
+      art.appendChild(pie);
     } else {
       const s = document.createElement("span");
       s.className = "pendiente";

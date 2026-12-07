@@ -1,8 +1,8 @@
 :root {
   --naranja: #FF7A1A;
-  --fondo: #0F1115;
-  --panel: #171A21;
-  --panel-2: #1E222B;
+  --fondo: #0B0D11;
+  --panel: #161921;
+  --panel-2: #1D2230;
   --texto: #F3F4F6;
   --suave: #9AA3B2;
   --linea: #2A2F3A;
@@ -16,33 +16,60 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color: var(--texto);
-  background:
-    linear-gradient(rgba(255, 122, 26, 0.05) 1px, transparent 1px) 0 0 / 100% 28px,
-    linear-gradient(90deg, rgba(255, 122, 26, 0.04) 1px, transparent 1px) 0 0 / 28px 100%,
-    var(--fondo);
+  background: var(--fondo);
   min-height: 100vh;
   line-height: 1.55;
   display: flex;
   flex-direction: column;
 }
 
-/* Puntos animados al final de las líneas */
-.puntos::after {
-  content: "";
-  display: inline-block;
-  width: 1.2em;
-  text-align: left;
-  color: var(--naranja);
-  animation: puntos 1.4s steps(4, end) infinite;
+/* Fondo animado: líneas eléctricas detrás de todo */
+#fondo {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
 }
-@keyframes puntos {
-  0%   { content: ""; }
-  25%  { content: "."; }
-  50%  { content: ".."; }
-  75%, 100% { content: "..."; }
+#fondo svg { width: 100%; height: 100%; display: block; }
+#fondo .linea-base {
+  fill: none;
+  stroke: var(--naranja);
+  stroke-opacity: 0.16;
+  stroke-width: 1;
+}
+#fondo .pulso {
+  fill: none;
+  stroke: #FFB27A;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-dasharray: 10 90;
+  stroke-dashoffset: 10;
+  filter: drop-shadow(0 0 4px rgba(255, 122, 26, 0.9));
+  animation-name: recorrer;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+#fondo .punto {
+  fill: var(--naranja);
+  opacity: 0.55;
+}
+#fondo .parpadeo {
+  animation: parpadeo 3s ease-in-out infinite;
+}
+@keyframes recorrer {
+  from { stroke-dashoffset: 10; }
+  to   { stroke-dashoffset: -100; }
+}
+@keyframes parpadeo {
+  0%, 100% { opacity: 0.2; }
+  50%      { opacity: 0.9; }
 }
 
 a { color: var(--naranja); }
+
+/* Contenido por encima del fondo */
+.barra, main, .pie { position: relative; z-index: 1; }
 
 /* Barra superior con menú */
 .barra {
@@ -55,7 +82,7 @@ a { color: var(--naranja); }
   justify-content: space-between;
   gap: 8px 16px;
   padding: 12px 20px;
-  background: rgba(15, 17, 21, 0.94);
+  background: rgba(11, 13, 17, 0.92);
   border-bottom: 1px solid var(--naranja);
   backdrop-filter: blur(6px);
 }
@@ -90,6 +117,7 @@ a { color: var(--naranja); }
 .menu a:focus-visible,
 .acciones a:focus-visible,
 .enlace:focus-visible,
+.tarjeta-enlace:focus-visible,
 .boton:focus-visible,
 .categoria summary:focus-visible {
   outline: 2px solid var(--naranja);
@@ -137,8 +165,8 @@ main {
 }
 .boton-principal { background: var(--naranja); color: #111; border: 1px solid var(--naranja); }
 .boton-principal:hover { background: #ff8c3a; }
-.boton-secundario { color: var(--naranja); border: 1px solid var(--naranja); }
-.boton-secundario:hover { background: rgba(255, 122, 26, 0.1); }
+.boton-secundario { color: var(--naranja); border: 1px solid var(--naranja); background: rgba(11, 13, 17, 0.6); }
+.boton-secundario:hover { background: rgba(255, 122, 26, 0.12); }
 
 /* Inicio: tarjetas */
 .tarjetas-inicio {
@@ -263,6 +291,8 @@ main {
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
   border-top: 1px solid var(--linea);
 }
+
+/* Tarjetas: la tarjeta entera es el link cuando está verificada */
 .tarjeta {
   background: var(--panel-2);
   border: 1px solid var(--linea);
@@ -271,20 +301,31 @@ main {
   display: flex;
   flex-direction: column;
   gap: 4px;
+  color: var(--texto);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease, background 0.15s ease;
 }
 .tarjeta h3 { margin: 0; font-size: 1rem; }
 .tarjeta p { margin: 0; font-size: 0.92rem; }
 .tarjeta .meta { font-size: 0.82rem; }
+
+.tarjeta-enlace { cursor: pointer; }
+.tarjeta-enlace:hover {
+  border-color: var(--color, var(--naranja));
+  background: #232a39;
+  transform: translateY(-2px);
+}
+.tarjeta-enlace:hover h3 { color: var(--naranja); }
+
 .enlace {
   margin-top: 8px;
   color: var(--naranja);
   font-weight: 600;
-  text-decoration: none;
   font-family: var(--mono);
   font-size: 0.9rem;
 }
-.enlace:hover { text-decoration: underline; }
 .enlace::after { content: " →"; }
+
 .pendiente { margin-top: 8px; color: var(--suave); font-size: 0.85rem; font-style: italic; }
 
 .vacio { color: var(--suave); text-align: center; padding: 40px 0; font-family: var(--mono); }
@@ -296,6 +337,7 @@ main {
   color: var(--suave);
   font-size: 0.85rem;
   font-family: var(--mono);
+  background: rgba(11, 13, 17, 0.9);
 }
 
 @media (max-width: 600px) {
@@ -308,6 +350,7 @@ main {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .puntos::after { animation: none; content: "..."; }
-  .flecha { transition: none; }
+  #fondo .parpadeo { animation: none; }
+  .flecha, .tarjeta { transition: none; }
+  .tarjeta-enlace:hover { transform: none; }
 }
