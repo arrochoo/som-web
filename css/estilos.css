@@ -287,10 +287,45 @@ main {
 .cuerpo-cat {
   display: grid;
   gap: 12px;
-  padding: 4px 18px 18px;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  padding: 14px 18px 18px;
   border-top: 1px solid var(--linea);
 }
+
+/* Buscador dentro de cada categoría */
+.buscador {
+  width: 100%;
+  background: var(--panel-2);
+  color: var(--texto);
+  border: 1px solid var(--linea);
+  border-radius: 4px;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 0.95rem;
+  min-height: 42px;
+}
+.buscador::placeholder { color: var(--suave); }
+.buscador:focus-visible {
+  outline: 2px solid var(--color, var(--naranja));
+  outline-offset: 2px;
+}
+.lista-cat {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+.sin-resultados { margin: 0; }
+
+/* Categoría con un solo recurso: botón directo, sin desplegable */
+.categoria-directa {
+  background: var(--panel);
+  border: 1px solid var(--linea);
+  border-left: 4px solid var(--color, var(--naranja));
+  border-radius: 6px;
+  padding: 16px 18px;
+  display: grid;
+  gap: 12px;
+}
+.categoria-directa .tarjeta { max-width: 520px; }
 
 /* Tarjetas: la tarjeta entera es el link cuando está verificada */
 .tarjeta {
@@ -345,7 +380,7 @@ main {
   .menu { width: 100%; }
   .menu a { font-size: 0.82rem; padding: 6px 8px; }
   .seccion h1 { font-size: 1.6rem; }
-  .cuerpo-cat { grid-template-columns: 1fr; }
+  .lista-cat { grid-template-columns: 1fr; }
   .categoria summary { padding: 14px; }
 }
 

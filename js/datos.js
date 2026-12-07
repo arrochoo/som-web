@@ -48,17 +48,15 @@ const RECURSOS = [
     categoria: "pasantias",
     titulo: "Prácticas profesionalizantes en escuelas técnicas (Ciudad)",
     descripcion: "Propuesta para estudiantes de 6.º año de escuelas técnicas de la Ciudad, que combina lo aprendido en la secundaria con experiencias de trabajo reales.",
-    url: "https://buenosaires.gob.ar/gcaba_historico/educacion-tecnica/practicas-profesionalizantes",
     zona: "caba",
-    estado: "verificado"
+    estado: "pendiente"
   },
   {
     categoria: "pasantias",
     titulo: "Prácticas educativas en ambientes de trabajo (provincia)",
     descripcion: "Nuevo sistema de prácticas de la Dirección General de Cultura y Educación bonaerense, según la Resolución 5356/24. Para escuelas técnicas y secundarias.",
-    url: "https://abc.gob.ar/",
     zona: "provincia",
-    estado: "verificado"
+    estado: "pendiente"
   },
   {
     categoria: "pasantias",
@@ -146,6 +144,33 @@ const RECURSOS = [
     titulo: "Adobe Express: currículum sencillo",
     descripcion: "Generador de currículum gratuito con plantillas. Permite descargar el resultado en PDF.",
     url: "https://www.adobe.com/es/express/create/resume/simple",
+    zona: "online",
+    estado: "verificado"
+  },
+  {
+    categoria: "curriculum",
+    titulo: "Europass: editor oficial de la Unión Europea",
+    descripcion: "Editor oficial para armar el CV Europass. Es gratuito, permite guardar el currículum en tu perfil y descargarlo.",
+    url: "https://europass.europa.eu/es",
+    textoBoton: "Abrir el editor",
+    zona: "online",
+    estado: "verificado"
+  },
+  {
+    categoria: "curriculum",
+    titulo: "Plantillas de currículum de Microsoft Word",
+    descripcion: "Plantillas gratuitas para abrir y editar directamente en Word, desde Archivo > Nuevo.",
+    url: "https://support.microsoft.com/es-ES/Word/use-a-template-to-create-a-resume",
+    textoBoton: "Ver cómo usar las plantillas",
+    zona: "online",
+    estado: "verificado"
+  },
+  {
+    categoria: "curriculum",
+    titulo: "Jooble: creador de currículum",
+    descripcion: "Creador gratuito con plantillas. Según su sitio, no pide tarjeta de crédito, no tiene costos ocultos y no pone marcas de agua.",
+    url: "https://es.jooble.org/cv-builder",
+    textoBoton: "Abrir el creador",
     zona: "online",
     estado: "verificado"
   },

@@ -1,6 +1,7 @@
-// Arma las categorías desplegables, las tarjetas y el filtro de zona a partir de datos.js
+// Arma las categorías desplegables, las tarjetas, el buscador y el filtro de zona a partir de datos.js
 (function () {
-  const estado = { zona: null };
+  // estado.abiertas recuerda qué categorías están desplegadas al volver a dibujar
+  const estado = { zona: null, busqueda: {}, abiertas: new Set() };
 
   const contZonas = document.getElementById("filtro-zonas");
   const contCategorias = document.getElementById("categorias");
@@ -26,6 +27,16 @@
         estado.zona = z.id; actualizar();
       }));
     });
+  }
+
+  // Quita tildes y pasa a minúsculas, para que "lanus" encuentre "Lanús"
+  function normalizar(t) {
+    return (t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+  }
+
+  function textoDeRecurso(r) {
+    const zona = ZONAS.find(z => z.id === r.zona);
+    return [r.titulo, r.descripcion, r.localidad || "", zona ? zona.nombre : ""].join(" ");
   }
 
   // Si el recurso está verificado, la tarjeta entera es un link.
@@ -68,11 +79,37 @@
     return art;
   }
 
-  // Cada categoría es un desplegable (details/summary) con una flecha hacia abajo
+  // Categoría con un solo recurso: el botón va directo, sin desplegable
+  function directa(cat, recurso) {
+    const bloque = document.createElement("section");
+    bloque.className = "categoria-directa";
+    bloque.style.setProperty("--color", cat.color);
+    const titulo = document.createElement("span");
+    titulo.className = "nombre-cat";
+    titulo.textContent = cat.nombre;
+    bloque.append(titulo, tarjeta(recurso));
+    return bloque;
+  }
+
+  // Dibuja solo la lista de tarjetas que coinciden con el texto del buscador
+  function pintarLista(lista, msg, recursos, texto) {
+    lista.innerHTML = "";
+    const q = normalizar(texto);
+    const filtrados = q ? recursos.filter(r => normalizar(textoDeRecurso(r)).includes(q)) : recursos;
+    filtrados.forEach(r => lista.appendChild(tarjeta(r)));
+    msg.textContent = filtrados.length === 0 ? "No encontramos resultados para \"" + texto.trim() + "\"." : "";
+    msg.hidden = filtrados.length > 0;
+  }
+
+  // Cada categoría con varios recursos es un desplegable, con buscador debajo del título
   function seccion(cat, recursos) {
     const det = document.createElement("details");
     det.className = "categoria";
     det.style.setProperty("--color", cat.color);
+    det.open = estado.abiertas.has(cat.id);
+    det.addEventListener("toggle", () => {
+      if (det.open) estado.abiertas.add(cat.id); else estado.abiertas.delete(cat.id);
+    });
 
     const sum = document.createElement("summary");
     const nombre = document.createElement("span");
@@ -89,14 +126,37 @@
 
     const cuerpo = document.createElement("div");
     cuerpo.className = "cuerpo-cat";
+
     if (recursos.length === 0) {
       const v = document.createElement("p");
       v.className = "meta";
       v.textContent = "Sin recursos para esta zona";
       cuerpo.appendChild(v);
-    } else {
-      recursos.forEach(r => cuerpo.appendChild(tarjeta(r)));
+      det.append(sum, cuerpo);
+      return det;
     }
+
+    const buscar = document.createElement("input");
+    buscar.type = "search";
+    buscar.className = "buscador";
+    buscar.placeholder = "Buscar en " + cat.nombre.toLowerCase() + "…";
+    buscar.setAttribute("aria-label", "Buscar en " + cat.nombre);
+    buscar.value = estado.busqueda[cat.id] || "";
+
+    const msg = document.createElement("p");
+    msg.className = "meta sin-resultados";
+    msg.hidden = true;
+
+    const lista = document.createElement("div");
+    lista.className = "lista-cat";
+
+    buscar.addEventListener("input", () => {
+      estado.busqueda[cat.id] = buscar.value;
+      pintarLista(lista, msg, recursos, buscar.value);
+    });
+
+    cuerpo.append(buscar, msg, lista);
+    pintarLista(lista, msg, recursos, buscar.value);
 
     det.append(sum, cuerpo);
     return det;
@@ -111,7 +171,11 @@
         r.categoria === cat.id && (estado.zona === null || r.zona === estado.zona)
       );
       total += recursos.length;
-      contCategorias.appendChild(seccion(cat, recursos));
+      if (recursos.length === 1) {
+        contCategorias.appendChild(directa(cat, recursos[0]));
+      } else {
+        contCategorias.appendChild(seccion(cat, recursos));
+      }
     });
     vacio.hidden = total > 0;
   }
