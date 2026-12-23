@@ -430,3 +430,19 @@ main {
 .tu-dispositivo[hidden] { display: none; }
 @keyframes rebote { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
 @media (prefers-reduced-motion: reduce) { .flecha { animation: none; } }
+
+/* Descargar: Windows y Android dentro de una sola ventana */
+.panel-descarga { padding: 0; overflow: hidden; }
+.panel-descarga .version-actual { padding: 20px 20px 16px; margin: 0; border-bottom: 1px solid var(--linea); }
+.panel-descarga .opciones-descarga { gap: 0; }
+.panel-descarga .opcion { background: transparent; border: none; border-radius: 0; margin: 0; }
+.panel-descarga .opcion + .opcion { border-left: 1px solid var(--linea); }
+.panel-descarga .opcion.actual { border-color: var(--linea); box-shadow: inset 0 3px 0 var(--naranja); }
+.panel-descarga > .nota { margin: 0; padding: 14px 20px; border-top: 1px solid var(--linea); color: var(--suave); }
+@media (max-width: 600px) { .panel-descarga .opcion + .opcion { border-left: none; border-top: 1px solid var(--linea); } }
+
+/* Descargar: archivos con el mismo look de la lista de assets de GitHub */
+.assets { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.asset { display: flex; align-items: center; gap: 10px; border: 1px solid var(--linea); border-radius: 6px; padding: 10px 12px; color: #58A6FF; text-decoration: none; font-size: 0.93rem; background: rgba(255, 255, 255, 0.02); }
+.asset:hover { border-color: #58A6FF; text-decoration: underline; }
+.asset-icono { color: var(--suave); flex: 0 0 auto; }
