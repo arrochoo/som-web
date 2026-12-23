@@ -562,6 +562,69 @@ const RECURSOS = [
 // Novedades de cada versión (la más nueva primero)
 const NOVEDADES = [
   {
+    version: "1.5.0",
+    titulo: "Tutorial de bienvenida",
+    cambios: [
+      "La primera vez que entrás, S.O.M. te muestra un recorrido por el menú. Lo podés saltear cuando quieras.",
+      "Podés volver a ver el tutorial desde Ayuda y sugerencias.",
+      "Sugerencias: antes de enviar, ahora podés cancelar.",
+      "Sobre nosotros tiene el link a la página de S.O.M."
+    ]
+  },
+  {
+    version: "1.4.0",
+    titulo: "Avisos en el celular y compartir horario",
+    cambios: [
+      "Avisos en el celular: te avisa de exámenes, tareas, exposiciones y TP aunque la app esté cerrada.",
+      "Configurable desde Mi cuenta > Notificaciones: elegís qué avisar y cuándo, y podés probar que funcione.",
+      "Compartir horario desde el celular: arma la imagen de tu horario para mandarla por WhatsApp o donde quieras.",
+      "En la compu, las ventanas de diálogo se ajustan mejor a lo que tienen adentro."
+    ]
+  },
+  {
+    version: "1.3.3",
+    titulo: "Arreglo para el celular",
+    cambios: [
+      "El aviso de versión nueva en el celular ahora abre la descarga del APK.",
+      "Los links de las materias y de Mi futuro se abren en el navegador."
+    ]
+  },
+  {
+    version: "1.3.2",
+    titulo: "Elegí con qué nota aprobás y mejoras para el celular",
+    cambios: [
+      "Nota de aprobación: en Mi cuenta elegís con qué nota se aprueba en tu colegio (del 4 al 10).",
+      "Nuevo inicio de sesión en el celular, más limpio y moderno.",
+      "Menú deslizando: pasá el dedo hacia la derecha para abrirlo y hacia la izquierda para cerrarlo.",
+      "Notas y Tareas en el celular: las tarjetas ya no se aprietan al cargar datos.",
+      "Gráfico de promedio completo, con todos los meses.",
+      "Calendario: en el celular el mes va arriba y el día elegido abajo."
+    ]
+  },
+  {
+    version: "1.3.1",
+    titulo: "Mejoras para la versión de celular",
+    cambios: [
+      "Las pantallas se acomodan bien en celulares: los botones de arriba ya no quedan cortados.",
+      "Ya no se abre el teclado solo al entrar.",
+      "Mi futuro y Notas se ven bien en pantallas chicas.",
+      "La ventana de nueva materia y el selector de color entran enteros en el celular.",
+      "La app del celular ahora avisa cuando hay una versión nueva."
+    ]
+  },
+  {
+    version: "1.3.0",
+    titulo: "Mi futuro y borrado de horario",
+    cambios: [
+      "Mi futuro: sección para organizar tu último año con listas de pasos (papeles de la facultad, inscripciones, lo que necesites). Aparece si tildás “Egreso este año” en Mi cuenta.",
+      "Borrar horario: con el horario desbloqueado, un botón borra todas las clases de una, con confirmación y la opción de borrar también los recreos.",
+      "Más rápido: la pantalla de Materias carga mucho más rápido, sobre todo en compus lentas.",
+      "Sin repetidos: si apretás Guardar varias veces seguidas, se guarda una sola vez.",
+      "Ventanas chicas: los títulos ya no se parten letra por letra cuando la ventana no está maximizada.",
+      "Egreso este año: la opción “Último año” cambió de nombre para que se entienda en cualquier colegio."
+    ]
+  },
+  {
     version: "1.2.0",
     titulo: "S.O.M. estrena logo",
     cambios: [
