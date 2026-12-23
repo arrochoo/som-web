@@ -4,13 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>S.O.M. · Sistema de Organización y Manejo del alumno</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="img/logo.png">
   <meta name="description" content="S.O.M.: app escolar para organizar materias, horarios, tareas y notas. Descargá el instalador y mirá la sección Mi futuro.">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
   <div id="fondo" aria-hidden="true"></div>
   <header class="barra">
-    <a class="marca" href="#inicio">S.O.M.</a>
+    <a class="marca" href="#inicio"><img class="marca-logo" src="img/logo.png" alt="" width="28" height="28">S.O.M.</a>
     <nav class="menu" aria-label="Secciones">
       <a href="#inicio" data-seccion="inicio">Inicio</a>
       <a href="#descargar" data-seccion="descargar">Descargar</a>
@@ -38,6 +40,33 @@
         <li><h3>Notas y promedios</h3><p>Promedio por materia y cuánto necesitás en la próxima evaluación.</p></li>
         <li><h3>Copias de seguridad</h3><p>Pasá tus datos a otra computadora cuando quieras.</p></li>
       </ul>
+
+      <div class="historia">
+        <aside class="historia-lado">
+          <h2>Cómo nació S.O.M.</h2>
+          <p>S.O.M. arrancó como una idea entre dos alumnos de escuela técnica que estaban cansados de lo mismo de siempre: fechas de examen anotadas en cualquier lado, el horario en una foto perdida en la galería.</p>
+          <p>Así que lo hicimos nosotros. Primero fue un programa para la compu, después llegaron los avisos, el horario para compartir con el curso, la sección Mi futuro y, al final, la versión para el celular.</p>
+        </aside>
+        <div class="carrusel" aria-roledescription="carrusel" aria-label="Capturas de S.O.M.">
+          <div class="carrusel-pantalla">
+          <figure class="captura activa"><img src="img/capturas/1.jpg" alt="Hoy: el resumen del día, con clases, próximos 7 días y tu promedio." width="1280" height="658" loading="lazy"><figcaption>Hoy: el resumen del día, con clases, próximos 7 días y tu promedio.</figcaption></figure>
+          <figure class="captura"><img src="img/capturas/2.jpg" alt="Materias: cada una con su color, profesor, horarios y promedio." width="1280" height="658" loading="lazy"><figcaption>Materias: cada una con su color, profesor, horarios y promedio.</figcaption></figure>
+          <figure class="captura"><img src="img/capturas/3.jpg" alt="Mi horario: la semana completa, con recreos y almuerzo, y el día de hoy resaltado." width="1280" height="658" loading="lazy"><figcaption>Mi horario: la semana completa, con recreos y almuerzo, y el día de hoy resaltado.</figcaption></figure>
+          <figure class="captura"><img src="img/capturas/4.jpg" alt="Tareas y exámenes: entregas, exámenes próximos y lo que ya completaste." width="1280" height="658" loading="lazy"><figcaption>Tareas y exámenes: entregas, exámenes próximos y lo que ya completaste.</figcaption></figure>
+          <figure class="captura"><img src="img/capturas/5.jpg" alt="Notas y promedios: promedio general, evolución del año y estado de cada materia." width="1280" height="658" loading="lazy"><figcaption>Notas y promedios: promedio general, evolución del año y estado de cada materia.</figcaption></figure>
+          <figure class="captura"><img src="img/capturas/6.jpg" alt="Mi futuro: listas para egresar y recursos para buscar pasantías o universidad." width="1280" height="658" loading="lazy"><figcaption>Mi futuro: listas para egresar y recursos para buscar pasantías o universidad.</figcaption></figure>
+          <figure class="captura"><img src="img/capturas/7.jpg" alt="Crear cuenta: completás tus datos y empezás a organizarte." width="1280" height="658" loading="lazy"><figcaption>Crear cuenta: completás tus datos y empezás a organizarte.</figcaption></figure>
+          <figure class="captura"><img src="img/capturas/8.jpg" alt="Recuperar contraseña: te llega un código al email de la cuenta." width="1280" height="658" loading="lazy"><figcaption>Recuperar contraseña: te llega un código al email de la cuenta.</figcaption></figure>
+          <figure class="captura"><img src="img/capturas/9.jpg" alt="Iniciar sesión: entrás a tus datos en un solo paso." width="1280" height="658" loading="lazy"><figcaption>Iniciar sesión: entrás a tus datos en un solo paso.</figcaption></figure>
+          </div>
+          <div class="carrusel-puntos"><button type="button" class="punto activo" aria-label="Ver captura 1"></button><button type="button" class="punto" aria-label="Ver captura 2"></button><button type="button" class="punto" aria-label="Ver captura 3"></button><button type="button" class="punto" aria-label="Ver captura 4"></button><button type="button" class="punto" aria-label="Ver captura 5"></button><button type="button" class="punto" aria-label="Ver captura 6"></button><button type="button" class="punto" aria-label="Ver captura 7"></button><button type="button" class="punto" aria-label="Ver captura 8"></button><button type="button" class="punto" aria-label="Ver captura 9"></button></div>
+        </div>
+        <aside class="historia-lado">
+          <h2>Hecho por alumnos, para alumnos</h2>
+          <p>No somos una empresa: somos Santiago y Benja, dos pibes que programan en sus ratos libres. Por eso S.O.M. es gratis, guarda tus datos en tu propio dispositivo y no te pide nada a cambio.</p>
+          <p>Está en etapa de prueba y lo vamos mejorando con lo que nos cuentan los que lo usan. Si algo no te sirve o se te ocurre una idea, escribinos: muchas de las funciones que tiene hoy salieron de sugerencias así. Lo que ves en las capturas es la versión de hoy, y cada actualización trae mejoras nuevas.</p>
+        </aside>
+      </div>
     </section>
 
     <!-- DESCARGAR -->

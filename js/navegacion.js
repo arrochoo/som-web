@@ -60,3 +60,27 @@
   const etiqueta = opcion.querySelector(".tu-dispositivo");
   if (etiqueta) etiqueta.hidden = false;
 })();
+
+// Inicio: carrusel de capturas, cambia cada 3 segundos
+(function () {
+  const carrusel = document.querySelector(".carrusel");
+  if (!carrusel) return;
+  const capturas = carrusel.querySelectorAll(".captura");
+  const puntos = carrusel.querySelectorAll(".punto");
+  let actual = 0;
+  let timer = null;
+  const mostrar = (n) => {
+    actual = (n + capturas.length) % capturas.length;
+    capturas.forEach((c, i) => c.classList.toggle("activa", i === actual));
+    puntos.forEach((p, i) => p.classList.toggle("activo", i === actual));
+  };
+  const iniciar = () => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    timer = setInterval(() => mostrar(actual + 1), 3000);
+  };
+  const parar = () => { clearInterval(timer); timer = null; };
+  puntos.forEach((p, i) => p.addEventListener("click", () => { mostrar(i); parar(); iniciar(); }));
+  carrusel.addEventListener("mouseenter", parar);
+  carrusel.addEventListener("mouseleave", iniciar);
+  iniciar();
+})();
