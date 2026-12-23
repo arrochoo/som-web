@@ -414,3 +414,19 @@ main {
   .flecha, .tarjeta { transition: none; }
   .tarjeta-enlace:hover { transform: none; }
 }
+
+/* Descargar: versión actual, opciones por plataforma */
+.version-actual { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 0 0 20px; }
+.version-actual p { margin: 0; color: var(--suave); }
+.etiqueta-latest { background: #2ea043; color: #fff; font-family: var(--mono); font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; }
+.opciones-descarga { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.opcion { position: relative; background: var(--panel); border: 1px solid var(--linea); border-radius: 8px; padding: 22px 20px 18px; }
+.opcion h2 { margin-top: 6px; }
+.opcion p { color: var(--suave); font-size: 0.93rem; margin: 0 0 10px; }
+.opcion .nota { font-size: 0.85rem; margin: 10px 0 0; }
+.opcion.actual { border-color: var(--naranja); }
+.flecha { display: block; color: var(--naranja); font-size: 1.6rem; line-height: 1; animation: rebote 1.6s ease-in-out infinite; }
+.tu-dispositivo { position: absolute; top: 14px; right: 14px; font-family: var(--mono); font-size: 0.75rem; color: var(--naranja); border: 1px solid var(--naranja); border-radius: 999px; padding: 2px 8px; }
+.tu-dispositivo[hidden] { display: none; }
+@keyframes rebote { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+@media (prefers-reduced-motion: reduce) { .flecha { animation: none; } }

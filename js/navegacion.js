@@ -48,3 +48,15 @@
   window.addEventListener("hashchange", desdeHash);
   desdeHash();
 })();
+
+// Descargar: marca la opción que corresponde al dispositivo del visitante
+(function () {
+  const ua = navigator.userAgent || "";
+  const plataforma = /Android/i.test(ua) ? "android" : /Windows/i.test(ua) ? "windows" : null;
+  if (!plataforma) return;
+  const opcion = document.querySelector('.opcion[data-plataforma="' + plataforma + '"]');
+  if (!opcion) return;
+  opcion.classList.add("actual");
+  const etiqueta = opcion.querySelector(".tu-dispositivo");
+  if (etiqueta) etiqueta.hidden = false;
+})();

@@ -43,21 +43,29 @@
     <!-- DESCARGAR -->
     <section id="descargar" class="seccion" aria-labelledby="t-descargar" hidden>
       <h1 id="t-descargar">Descargar</h1>
-      <p class="lead">Última versión: <strong data-version>1.5.0</strong></p>
-      <div class="bloque">
-        <h2>Windows</h2>
-        <p>Bajá el instalador desde la última versión publicada y ejecutalo. Vas a necesitar permiso de administrador para instalarlo.</p>
-        <a class="boton-principal" href="https://github.com/arrochoo/SOM-releases/releases/latest" target="_blank" rel="noopener noreferrer">Ir a la última versión</a>
+      <div class="version-actual">
+        <span class="etiqueta-latest">Latest</span>
+        <p>Asegurate de tener la última versión: es la que tiene la etiqueta verde <strong>Latest</strong> en GitHub. Versión actual: <strong data-version>1.5.0</strong></p>
       </div>
-      <div class="bloque">
-        <h2>Actualizaciones</h2>
-        <p>Cuando sale una versión nueva, S.O.M. te avisa y la instala sin que tengas que volver a bajarla a mano.</p>
+      <div class="opciones-descarga">
+        <div class="opcion" data-plataforma="windows">
+          <span class="flecha" aria-hidden="true">&#8595;</span>
+          <span class="tu-dispositivo" hidden>Estás en PC</span>
+          <h2>PC (Windows)</h2>
+          <p>Hacé clic en el botón para bajar el instalador <strong>.exe</strong>, abrilo y seguí los pasos. Necesitás permiso de administrador.</p>
+          <a class="boton-principal" href="https://github.com/arrochoo/SOM-releases/releases/latest" target="_blank" rel="noopener noreferrer">Descargar .exe</a>
+          <p class="nota">Si ya tenés S.O.M., se actualiza sola.</p>
+        </div>
+        <div class="opcion" data-plataforma="android">
+          <span class="flecha" aria-hidden="true">&#8595;</span>
+          <span class="tu-dispositivo" hidden>Estás en el celular</span>
+          <h2>Celular (Android)</h2>
+          <p>Hacé clic en el botón para bajar el archivo <strong>.apk</strong>, abrilo y tocá Instalar. Si Android pregunta, permití la instalación desde esta fuente.</p>
+          <a class="boton-principal" href="https://github.com/arrochoo/SOM-releases/releases/latest" target="_blank" rel="noopener noreferrer">Descargar .apk</a>
+          <p class="nota">Si ya tenés la 1.3.3 o más nueva, la app te avisa y tocás Descargar.</p>
+        </div>
       </div>
-      <div class="bloque">
-        <h2>Android</h2>
-        <p>La versión para celular está en la misma página de la última versión publicada. Bajala desde ahí e instalala.</p>
-        <a class="boton-principal" href="https://github.com/arrochoo/SOM-releases/releases/latest" target="_blank" rel="noopener noreferrer">Ir a la última versión</a>
-      </div>
+      <p class="nota">Tus datos no se tocan al actualizar.</p>
     </section>
 
     <!-- PRESENTACIÓN -->
