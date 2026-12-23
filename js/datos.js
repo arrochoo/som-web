@@ -575,4 +575,4 @@ const NOVEDADES = [
   }
 ];
 
-const VERSION_ACTUAL = "1.2.0";
+const VERSION_ACTUAL = "1.5.0";
