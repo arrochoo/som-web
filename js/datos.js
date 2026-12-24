@@ -562,6 +562,20 @@ const RECURSOS = [
 // Novedades de cada versión (la más nueva primero)
 const NOVEDADES = [
   {
+    version: "1.6.0",
+    titulo: "Inicio renovado, foto de perfil, banner y más",
+    cambios: [
+      "Foto de perfil y banner arriba de tu Inicio: tocá la foto o el banner y el lapicito para cambiarlos.",
+      "Editar imagen, como en Discord: arrastrá, acercá y girá la imagen. Banner al estilo YouTube y 6 banners de fábrica.",
+      "La foto y el banner se guardan en la copia de seguridad (.som).",
+      "Inicio renovado: el próximo examen de un vistazo, los próximos 7 días con ícono según el tipo y un recordatorio para cargar la nota después de un examen, exposición o TP.",
+      "Recordar usuario: activalo en Mi cuenta y al entrar solo ponés la contraseña. La contraseña nunca se guarda.",
+      "Más avisos: 1 semana antes y 3 días antes de cada examen, tarea, exposición o TP. Elegís cuáles en Mi cuenta > Notificaciones.",
+      "Celular: deslizá el dedo hacia la izquierda en cualquier parte para cerrar el menú.",
+      "Arreglo: “No lleva nota” ahora también se guarda en la copia de seguridad."
+    ]
+  },
+  {
     version: "1.5.0",
     titulo: "Tutorial de bienvenida",
     cambios: [
@@ -638,4 +652,4 @@ const NOVEDADES = [
   }
 ];
 
-const VERSION_ACTUAL = "1.5.0";
+const VERSION_ACTUAL = "1.6.0";
